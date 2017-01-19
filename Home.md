@@ -13,8 +13,8 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* Jani Kerttula, K8958
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
 
 
