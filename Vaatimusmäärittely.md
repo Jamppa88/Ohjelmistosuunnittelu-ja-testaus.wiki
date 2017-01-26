@@ -65,9 +65,19 @@ sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. N
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
 | Sidosryhmä/Asiakasprofiili | Tehtävä | Muuta |
 |:---------------------------|---------|------:|
-| Opiskelija Olli | Opinnäytetyön tekijä | Ehkä joskus insinööri |
+| [1. Opiskelija Olli]() | Opinnäytetyön tekijä | kova tekijä |
+| 2. Opiskelija Oskari | Opinnäytetyön tekijä | motivaatio-ongelmia |
+| Opiskelija Eveliina | Vertaisarvioija | opiskelija itsekin |
+| KV Keskinen | Koulutusvastaava/ Opinnäytetyön hyväksyjä | |
+| 1. Ohjaaja Mattinen | Arvioija/Avustaja | |
+| 2. Ohjaaja Veronica | Arvioija/Riippakivi | |
+| Tilaaja Askola | Työn tilaaja | Haluaa tuloksia! |
+| Käsittelylautakunta | Päättää ONT:n arvosanan | |
+| Vääräuskoinen | Haittaa hommia | Ei pidelty tarpeeksi lapsena |
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
