@@ -68,7 +68,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Sidosryhmä/Asiakasprofiili | Tehtävä | Muuta |
 |:---------------------------|---------|------:|
-| [1. Opiskelija Olli]() | Opinnäytetyön tekijä | kova tekijä |
+| [1. Opiskelija Olli](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/1.-Opiskelija-Olli) | Opinnäytetyön tekijä | kova tekijä |
 | 2. Opiskelija Oskari | Opinnäytetyön tekijä | motivaatio-ongelmia |
 | Opiskelija Eveliina | Vertaisarvioija | opiskelija itsekin |
 | KV Keskinen | Koulutusvastaava/ Opinnäytetyön hyväksyjä | |
