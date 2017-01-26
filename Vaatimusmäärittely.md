@@ -40,11 +40,16 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Työn tilaaja on Karo Saharinen.
+* Karo Saharinen, lehtori, Senior Lecturer
+* IT-Instituutti, JAMK
+* karo.saharinen@jamk.fi
 
 ### Vaatimusmäärittelyn toimittaja
 
-Toimittaja on Jani Kerttula.
+* Jani Kerttula, opiskelija
+* Opiskelijanumero K8958
+* Jyväskylän Ammattikorkeakoulu
+* K8958@student.jamk.fi
 
 ## Asiakastarina
 
