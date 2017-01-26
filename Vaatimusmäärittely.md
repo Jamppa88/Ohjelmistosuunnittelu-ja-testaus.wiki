@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-Toimeksiantona on tehdä vaatimusmäärittely opinnäytetyön arvionti työkalulle, jolla helpottaisi ja selkeyttäisi opinnäytetyön arviontia kaikille sidosryhmille.
+Toimeksiantona on tehdä vaatimusmäärittely opinnäytetyön arvionti työkalulle, jolla helpottaisi ja selkeyttäisi opinnäytetyön arviontia kaikille sidosryhmille. Tehdään harjoitustyönä kurssille TTOS0100: Ohjelmistosuunnittelu ja testaus.
 
 
 ### Palvelukuvaus
