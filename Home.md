@@ -5,7 +5,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Opinnäytetyön arviontityökalun vaatimusmäärittely
 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/6/62/Elephant_in_Battle.jpg)
