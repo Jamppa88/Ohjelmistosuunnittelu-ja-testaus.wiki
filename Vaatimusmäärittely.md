@@ -41,16 +41,17 @@ Work in progress!
 
 ## Asiakastarina
 
-Work in progress!
+Opiskelujaan viimeistelevä opiskelija Olli saa tehtyä opinnäytetyönsä, ja aloittaa viimeisen prosessin siinä: arvioinnin.
+Hänellä on 2 määrättyä opinnäytetyön ohjaajaa, ja hän on myös pyytänyt ystäväänsä Eveliinaa arvioimaan hänen työnsä.
+Työnsä hän teki Sonera Oyj:lle verkkoratkaisumalleista, ja nyt olisi aika aloittaa arviointi.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Work in progress!
+Ensimmäisenä on itse ONT:n tekijä, joka on opiskelija JAMKissa. Myös vertaisarvoija on opiskelija. Palvelu on pääsääntöisesti käytössä 1. ja 2. ohjaajalla, ja koulutusvastaavalla (KV). Arvionti pyytö lähtee myös työn tilaajalle. Lopuksi työkalua käyttää ONT-käsittelylautakunta. On myös mahdollisuus pahantekijälle, kutsukaamme häntä vääräuskoiseksi.
 
 | Sidosryhmä/Asiakasprofiili | Tehtävä | Muuta |
 |:---------------------------|---------|------:|
-| [1. Opiskelija Olli](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#1-opiskelija-olli) | Opinnäytetyön tekijä | kova tekijä |
-| 2. Opiskelija Oskari | Opinnäytetyön tekijä | motivaatio-ongelmia |
+| [Opiskelija Olli](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#1-opiskelija-olli) | Opinnäytetyön tekijä | kova tekijä |
 | Opiskelija Eveliina | Vertaisarvioija | opiskelija itsekin |
 | KV Keskinen | Koulutusvastaava/ Opinnäytetyön hyväksyjä | |
 | 1. Ohjaaja Mattinen | Arvioija/Avustaja | |
@@ -67,7 +68,7 @@ Work in progress!
 
 ## Asiakaspolku (Customer Journey)
 
-Work in progress!
+Olli laittaa 
 
 ![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Asiakaspolku.png)
 
@@ -76,34 +77,17 @@ Work in progress!
 
 Work in progress!
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Work in progress!
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![]()
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 Work in progress!
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -114,47 +98,19 @@ Work in progress!
 
 Work in progress!
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
 ### Luotettavuus?
 
 Work in progress!
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva?
 
 Work in progress!
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
 
 Work in progress!
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -162,73 +118,40 @@ Work in progress!
 
 Work in progress!
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![]()
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 Work in progress!
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
 
 ## Julkaisun suunnitelma
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
 ### Ylläpito (Maintenance)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![]()
 
 
 # Testauksen vaatimukset (Testing requirements)
 
 ### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
 
 
 # Tunnistetut riskit ja testikohteet
@@ -244,11 +167,5 @@ Work in progress!
 
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
