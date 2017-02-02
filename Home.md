@@ -8,7 +8,7 @@ Tämä on harjoitustyön etusivu
 # Opinnäytetyön arviontityökalun vaatimusmäärittely
 
 
-![](https://upload.wikimedia.org/wikipedia/commons/6/62/Elephant_in_Battle.jpg)
+![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Etusivu_kuva.jpg)
 
 
 ### Tiedot
