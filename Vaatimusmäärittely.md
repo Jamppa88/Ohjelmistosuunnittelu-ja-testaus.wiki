@@ -6,7 +6,7 @@
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Asiakaspolku](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
