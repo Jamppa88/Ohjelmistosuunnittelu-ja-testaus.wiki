@@ -49,7 +49,7 @@ Work in progress!
 
 | Sidosryhmä/Asiakasprofiili | Tehtävä | Muuta |
 |:---------------------------|---------|------:|
-| [1. Opiskelija Olli](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit) | Opinnäytetyön tekijä | kova tekijä |
+| [1. Opiskelija Olli](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#1-opiskelija-olli) | Opinnäytetyön tekijä | kova tekijä |
 | 2. Opiskelija Oskari | Opinnäytetyön tekijä | motivaatio-ongelmia |
 | Opiskelija Eveliina | Vertaisarvioija | opiskelija itsekin |
 | KV Keskinen | Koulutusvastaava/ Opinnäytetyön hyväksyjä | |
