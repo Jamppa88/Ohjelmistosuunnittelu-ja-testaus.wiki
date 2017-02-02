@@ -24,7 +24,7 @@ Toimeksiantona on tehdä vaatimusmäärittely opinnäytetyön arvionti työkalul
 
 ### Palvelukuvaus
 
-Work in progress!
+Työkalun tarkoituksena on suoraviivaistaa ja helpottaa opinnäytetyön arviontia. Palvelu toimii Internetissä, jossa on selkeät kuvaukset eri arvosanaperusteista, että kaikki osapuolet pystyvät arvioimaan selkeästi työn. Arvioinnin alussa osapuolet saavat sähköpostissa linkin uniikkille arviontisivulle, joka tietää kuka tekee arvion. Kaikki arviot saatuaan palvelu ilmoittaa, että työ on valmis loppuarviointiin.
 
 ### Vaatimusmäärittelytyön tilaaja
 
