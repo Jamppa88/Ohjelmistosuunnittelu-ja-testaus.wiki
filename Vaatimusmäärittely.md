@@ -69,7 +69,7 @@ Work in progress!
 
 Work in progress!
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Asiakaspolku.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
