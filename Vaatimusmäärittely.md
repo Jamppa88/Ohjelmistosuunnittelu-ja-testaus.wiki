@@ -98,7 +98,7 @@ Olli laittaa
 
 Work in progress!
 
-![]()
+![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/UseCase_Opiskelija.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
