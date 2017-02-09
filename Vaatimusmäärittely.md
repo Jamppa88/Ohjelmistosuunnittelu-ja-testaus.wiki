@@ -75,7 +75,16 @@ Olli laittaa
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Work in progress!
+| Id | Vaatimuksen kuvaus | Kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| VAA001| Järjestelmä lähettää osapuolille automaattisesti kutsun arvioon | Toiminnallinen | |
+| VAA002| Oppilaitoksen osapuolet voivat kirjautua tunnuksillaan palveluun | Toiminnallinen | |
+| VAA003| Oppilaitoksen ulkopuoliset osapuolet saavat uniikin linkin sähköpostiin, josta pystyvät arvioimaan | Toiminnallinen | |
+| VAA004| Järjestelmä ilmoittaa sähköpostilla vastaaville, että arviot ovat saatu | Toiminnallinen | |
+| VAA005|  | | |
+| VAA101| Järjestelmä toimii yleisimmissä Internet-selaimissa (Chrome, Firefox, IE, Opera) | Ei-toiminnallinen | |
+| VAA102| Internet-sivujen pitää latautua alle 5 sekunnin | Ei-toiminnallinen | |
+| VAA103| Järjestelmä on suojattu yleisimmiltä tietoturvahyökkäyksiltä | Ei-toiminnallinen | |
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
