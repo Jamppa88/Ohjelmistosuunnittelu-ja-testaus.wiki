@@ -83,8 +83,15 @@ Olli laittaa
 | VAA004| Järjestelmä ilmoittaa sähköpostilla vastaaville, että arviot ovat saatu | Toiminnallinen | |
 | VAA005|  | | |
 | VAA101| Järjestelmä toimii yleisimmissä Internet-selaimissa (Chrome, Firefox, IE, Opera) | Ei-toiminnallinen | |
-| VAA102| Internet-sivujen pitää latautua alle 5 sekunnin | Ei-toiminnallinen | |
+| VAA102| Internet-sivujen pitää latautua alle 5 sekunnin vähintään 2MB/s yhteyksillä | Ei-toiminnallinen | |
 | VAA103| Järjestelmä on suojattu yleisimmiltä tietoturvahyökkäyksiltä | Ei-toiminnallinen | |
+| VAA104| Järjestelmä kestää yli 10000 käyttäjää samanaikaisesti | Ei-toiminnallinen | |
+| VAA105| Käyttöliittymä on selkeä ja helppokäyttöinen | Ei-toiminnallinen | |
+| VAA106| Uniikit linkit vaatimuksesta VAA003 poistuvat käytöstä käytön jälkeen | Ei-toiminnallinen | |
+| VAA107| Verkkosivut toimivat mobiililaitteilla | Ei-toiminnallinen | |
+| VAA108| Verkkosivut skaalautuvat näytön tarkkuuden/koon mukaan | Ei-toiminnallinen | |
+| VAA109| Arviointisivulla arviointiperusteet ovat selkeästi luettavissa | Ei-toiminnallinen | |
+
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
