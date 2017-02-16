@@ -82,6 +82,7 @@ Olli laittaa
 | VAA003| Oppilaitoksen ulkopuoliset osapuolet saavat uniikin linkin sähköpostiin, josta pystyvät arvioimaan | Toiminnallinen | |
 | VAA004| Järjestelmä ilmoittaa sähköpostilla vastaaville, että arviot ovat saatu | Toiminnallinen | |
 | VAA005| Sivuilta löytyy linkki ONT:n pdf-tiedostoon | Toiminnallinen | |
+| VAA006| Järjestelmä lähettää viikon välein muistutuksen, jos arviontia ei ole tehty | Toiminnallinen | |
 | VAA101| Järjestelmä toimii yleisimmissä Internet-selaimissa (Chrome, Firefox, IE, Opera) | Ei-toiminnallinen | |
 | VAA102| Internet-sivujen pitää latautua alle 5 sekunnin vähintään 2MB/s yhteyksillä | Ei-toiminnallinen | |
 | VAA103| Järjestelmä on suojattu yleisimmiltä tietoturvahyökkäyksiltä | Ei-toiminnallinen | |
