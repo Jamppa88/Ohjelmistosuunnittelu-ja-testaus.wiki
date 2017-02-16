@@ -47,7 +47,7 @@ Työnsä hän teki Sonera Oyj:lle verkkoratkaisumalleista, ja nyt olisi aika alo
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Ensimmäisenä on itse ONT:n tekijä, joka on opiskelija JAMKissa. Myös vertaisarvoija on opiskelija. Palvelu on pääsääntöisesti käytössä 1. ja 2. ohjaajalla, ja koulutusvastaavalla (KV). Arvionti pyytö lähtee myös työn tilaajalle. Lopuksi työkalua käyttää ONT-käsittelylautakunta. On myös mahdollisuus pahantekijälle, kutsukaamme häntä vääräuskoiseksi.
+Ensimmäisenä on itse ONT:n tekijä, joka on opiskelija JAMKissa. Myös vertaisarvoija on opiskelija. Palvelu on pääsääntöisesti käytössä 1. ja 2. ohjaajalla.. Arviointi pyyntö lähtee myös työn tilaajalle. Lopuksi työkalua käyttää ONT-käsittelylautakunta. On myös mahdollisuus pahantekijälle, kutsukaamme häntä vääräuskoiseksi.
 
 | Sidosryhmä/Asiakasprofiili | Tehtävä | Muuta |
 |:---------------------------|---------|------:|
