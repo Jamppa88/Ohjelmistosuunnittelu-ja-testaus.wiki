@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp](http://ninjamock.com/s/T549H)
+* [Palvelu MockUp](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -131,6 +131,8 @@ Work in progress!
 
 
 ## Palvelu MockUp-prototyyppi
+
+[Linkki prototyyppiin](http://ninjamock.com/s/T549H)
 
 
 Work in progress!
