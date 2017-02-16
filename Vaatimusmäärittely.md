@@ -135,11 +135,6 @@ Work in progress!
 [Linkki prototyyppiin](http://ninjamock.com/s/T549H)
 
 
-Work in progress!
-
-![]()
-
-
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 Work in progress!
