@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
+* [Palvelun prototyyppi](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -97,8 +97,6 @@ Olli laittaa
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-Work in progress!
-
 ![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/UseCase_Opiskelija.png)
 
 
@@ -130,7 +128,7 @@ Work in progress!
 Work in progress!
 
 
-## Palvelu MockUp-prototyyppi
+## Palvelun MockUp-prototyyppi
 
 [Linkki prototyyppiin](http://ninjamock.com/s/T549H)
 
