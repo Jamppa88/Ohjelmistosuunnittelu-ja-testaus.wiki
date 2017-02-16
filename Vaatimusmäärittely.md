@@ -130,7 +130,10 @@ Work in progress!
 
 ## Palvelun MockUp-prototyyppi
 
+[![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Proto_kuva.PNG)](http://ninjamock.com/s/T549H)
+
 [Linkki prototyyppiin](http://ninjamock.com/s/T549H)
+
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
