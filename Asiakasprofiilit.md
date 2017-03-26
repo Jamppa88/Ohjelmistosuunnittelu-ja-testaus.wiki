@@ -37,7 +37,7 @@ Lapset ostivat opiskelujen alettua hänelle tablettitietokoneen, mutta Eveliina 
 # 1. Ohjaaja 
 ![Tähän kuva](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/1_ohjaaja.png)
 
-* Arto Nyberg, 32-vuotias insinööri
+* Arto Mattinen, 32-vuotias insinööri
 * Kouluttaja/lehtori
 * Tekniikkaguru
 * Aikoinaan valmistunut korkeakoulusta, nykyään tekee lehtorin töitä JAMKissa. Arto on innokas 3D-tulostaja ja hänellä on aina jotain pientä projektia kehitteillä.
@@ -55,7 +55,7 @@ Laitekanta hiukan vanhentunutta, muttei kuitenkaan tehotonta.
 # 2. Ohjaaja
 ![Tähän kuva](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/2_ohjaaja.png)
 
-* Kirsi Kernel, 56-vuotias matematiikan opettaja
+* Veronica Kernel, 56-vuotias matematiikan opettaja
 * Matematiikan lehtori
 * Uuden oppija
 * Pitkään jo alalla ollut vahva osaaja, mutta tietotekniset laitteet eivät ole aivan täysin hallussa.
@@ -73,7 +73,7 @@ Kotoa löytyy tietokone, jota käyttää enimmäkseen kissavideoiden katseluun.
 # Koulutusvastaava
 ![Tähän kuva](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Koulutusvastaava.png)
 
-* Pertti Kempele, 40-vuotias DI
+* Pertti Keskinen, 40-vuotias DI
 * Vastaa opinnäytetyön aiheesta
 * Suoraselkäinen ja ylpeä henkilö. Harrastaa veneilyä, golfia ja ulkomaanmatkoja.
 * Arvot: Kaikki voisi aina olla paremmin
@@ -90,7 +90,7 @@ Kaikki on priimatavaraa, ja osaa jopa jotenkin käyttääkin niitä.
 # Tilaaja
 ![Tähän kuva](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Tilaaja.png)
 
-* Veikko Eskimo, 57-vuotias TJ
+* Veikko Askola, 57-vuotias TJ
 * Tilannut opinnäytetyön
 * Ekonomi
 * Soneralla toimitusjohtajana, tehnyt näitä hommia jo ikuisuuden. Veikko viettää aikansa perheensä kanssa.
