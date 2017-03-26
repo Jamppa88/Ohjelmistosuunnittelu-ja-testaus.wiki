@@ -12,10 +12,8 @@
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelun prototyyppi](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+
 
 ## Johdatus
 
