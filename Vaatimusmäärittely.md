@@ -105,6 +105,8 @@ Olli antaa viimeisimmän version opinnäytetyöstään 1. ohjaajalle, joka totea
 
 Tilaajan osalla homma toimii hiukan eri tavalla, koska tilaajalle ei mitä todennäköisimmin ole AD-tunnuksia oppilaitoksen järjestelmään. Tilaaja saa kutsun arviointiin, jossa aluksi kysytään perustietoja arvioijasta kirjautumisen sijaan: nimi, yritys, työnimike, puhelinnumero ja sähköposti uudestaan. Tämän jälkeen tilaaja pääsee samaan ruutuun kuin muutkin, eli itse arviontiin, josta löytyy myös linkki opinnäytetyöhön.
 
+![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/UseCase_Tilaaja.png)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 Work in progress!
