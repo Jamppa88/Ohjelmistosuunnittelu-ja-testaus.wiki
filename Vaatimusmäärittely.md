@@ -53,7 +53,7 @@ Ensimmäisenä on itse ONT:n tekijä, joka on opiskelija JAMKissa. Myös vertais
 | [Opiskelija Eveliina](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#vertaisarvioija-eveliina) | Vertaisarvioija | opiskelija itsekin |
 | [KV Keskinen](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#koulutusvastaava) | Koulutusvastaava/ Opinnäytetyön hyväksyjä | |
 | [1. Ohjaaja Mattinen](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#1-ohjaaja) | Arvioija/Avustaja | |
-| [2. Ohjaaja Veronica](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#2-ohjaaja) | Arvioija/Riippakivi | |
+| [2. Ohjaaja Veronica](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#2-ohjaaja) | Arvioija | |
 | [Tilaaja Askola](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#tilaaja) | Työn tilaaja | Haluaa tuloksia! |
 | [Käsittelylautakunta](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#k%C3%A4sittelylautakunta) | Päättää ONT:n arvosanan | |
 | [Vääräuskoinen](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Asiakasprofiilit#v%C3%A4%C3%A4r%C3%A4uskoinen) | Haittaa hommia | Ei pidelty tarpeeksi lapsena |
