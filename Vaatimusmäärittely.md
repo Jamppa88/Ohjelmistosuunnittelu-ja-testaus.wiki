@@ -109,30 +109,30 @@ Tilaajan osalla homma toimii hiukan eri tavalla, koska tilaajalle ei mitä toden
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Work in progress!
+Toiminnallisesti palvelu pidetään hyvin yksinkertaisena, muttta tärkeimmät puolet ovat arviontikutsujen automaattinen lähettäminen, ilmoittaminen kun arvioinnit ovat tehty ja kirjautumisen sisällyttäminen. Myös olennaisena osana on linkki pdf-muotoiseen opinnäytetyöhön, että sen voi tarvittaessa lukea uudestaan tai ensimmäistä kertaa ilman, että tarvitsee lähteä etsimään kopiota.
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Work in progress!
+Alle listataan aiheittain ajatuksia ei-toiminnallisista vaatimuksista.
 
 ### Suorituskyky? (Performance)
 
-Work in progress!
+Koska palvelun on tarkoitus olla yksinkertainen, suoraviivainen ja helposti käytettävä, järjestelmän suorituskyky pitäisi olla myös ensiluokkainen. Järjestelmän pitää pystyä käsittelemään ainakin 10000 käyttäjää samanaikaisesti, jottei se kaadu rasituksen alla. Sivujen tarvitsee myös latautua nopeasti, mutta sen ei pitäisi olla ongelma näin kevyeltä ratkaisulta.
 
 ### Luotettavuus?
 
-Work in progress!
+Luotettavuus pohjautuu aluksi kerättyyn sähköpostilistaan, jotta varsinkin tilaajalle saadaan lähetettyä linkki luotettavasti. Kirjautuminen omilla opiskelija/henkilökuntatunnuksilla estää väärinkäytön heidän osaltaan, mutta luotettavuuden tukemiseksi tilaajan kohdalta on tarpeellista saada jotain olennaisia perustietoja, että tarvittaessa voidaan vahvistaa henkilö oikeaksi.
 
 
 ### Tietoturva?
 
-Work in progress!
+Järjestelmä on tarpeellista suojata ulkopuolisilta hyökkäyksiltä, koska käsittelyssä on henkilötietoja ja kirjautumistietoja muihinkin järjestelmiin. Muuten pidetään sivusto suojattuna, samaan tapaan kuin verkkokauppa esimerkiksi.
 
 
 ### Käytettävyys
 
-Work in progress!
+Käytettävyys esittää pääosaa järjestelmessä, eli kaikki turha on karsittu pois, ja linkit, arviontiperusteet ja yleinen käytettävyys on selkeää ja helppoa.
 
 
 ## Palvelun MockUp-prototyyppi
@@ -145,31 +145,10 @@ Work in progress!
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-Work in progress!
-
-
-## Julkaisun suunnitelma
-
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![]()
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![]()
-
+* Selkeys ja helppokäyttöisyys
+* Kirjautuminen AD-tunnuksilla
+* Uniikki linkki tilaajaosapuolelle
+* Linkki pdf-muotoiseen opinnäytetyöhön
 
 # Testauksen vaatimukset (Testing requirements)
 
@@ -181,13 +160,6 @@ ER-kaavio
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
-
-### Dokumentit, standardit ja lähteet
-
-Work in progress!
-
-*Lähteet*
 
 
 
