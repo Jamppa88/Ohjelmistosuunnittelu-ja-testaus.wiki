@@ -143,10 +143,9 @@ Käytettävyys esittää pääosaa järjestelmessä, eli kaikki turha on karsitt
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-* Selkeys ja helppokäyttöisyys
-* Kirjautuminen AD-tunnuksilla
-* Uniikki linkki tilaajaosapuolelle
-* Linkki pdf-muotoiseen opinnäytetyöhön
+* [Selkeys ja helppokäyttöisyys](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-1)
+* [Kirjautuminen AD-tunnuksilla](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
+* [Linkki pdf-muotoiseen opinnäytetyöhön](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-3)
 
 # Testauksen vaatimukset (Testing requirements)
 
