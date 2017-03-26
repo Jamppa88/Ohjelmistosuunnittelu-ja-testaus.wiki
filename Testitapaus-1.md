@@ -16,6 +16,10 @@ Tarkista että kirjautuminen toimii AD-tunnuksilla, ja siihen kuluva aika ei yli
 
 Tarkistetaan, että palvelun kirjautumispalvelu toimii, eikä kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. 
 
+### Linkit
+
+  * Vaatimus: [VAA002](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)  
+  * Ominaisuus: [Kirjautuminen AD-tunnuksilla](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Ominaisuus-2)
 
 ### Alkutilanne (Pre-state): 
 
