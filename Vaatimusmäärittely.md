@@ -68,11 +68,11 @@ Ensimmäisenä on itse ONT:n tekijä, joka on opiskelija JAMKissa. Myös vertais
 
 ## Asiakaspolku (Customer Journey)
 
-Olli antaa viimeisimmän version opinnäytetyöstään 1. ohjaajalle, joka toteaa, että työ on valmis arvioitavaksi. Seuraavaksi kerätään lista henkilöistä ja heidän sähköpostiosoitteistaan, joiden tarvitsee arvioida työ. Alla oleva kuvaus pätee kaikkiin oppilaitoksen osapuoliin.
+Alla oleva kuvaus kuvaa järjestelmän toimintaa.
 
 ![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/Asiakaspolku.png)
 
-Tilaajan osalla homma toimii hiukan eri tavalla, koska tilaajalle ei mitä todennäköisimmin ole AD-tunnuksia oppilaitoksen järjestelmään. Tilaaja saa kutsun arviointiin, jossa aluksi kysytään perustietoja arvioijasta kirjautumisen sijaan: nimi, yritys, työnimike, puhelinnumero ja sähköposti uudestaan. Tämän jälkeen tilaaja pääsee samaan ruutuun kuin muutkin, eli itse arviontiin, josta löytyy myös linkki opinnäytetyöhön.
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
@@ -99,8 +99,11 @@ Tilaajan osalla homma toimii hiukan eri tavalla, koska tilaajalle ei mitä toden
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+Olli antaa viimeisimmän version opinnäytetyöstään 1. ohjaajalle, joka toteaa, että työ on valmis arvioitavaksi. Seuraavaksi kerätään lista henkilöistä ja heidän sähköpostiosoitteistaan, joiden tarvitsee arvioida työ. Alla oleva kuvaus pätee kaikkiin oppilaitoksen osapuoliin.
+
 ![](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/blob/master/UseCase_Opiskelija.png)
 
+Tilaajan osalla homma toimii hiukan eri tavalla, koska tilaajalle ei mitä todennäköisimmin ole AD-tunnuksia oppilaitoksen järjestelmään. Tilaaja saa kutsun arviointiin, jossa aluksi kysytään perustietoja arvioijasta kirjautumisen sijaan: nimi, yritys, työnimike, puhelinnumero ja sähköposti uudestaan. Tämän jälkeen tilaaja pääsee samaan ruutuun kuin muutkin, eli itse arviontiin, josta löytyy myös linkki opinnäytetyöhön.
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
