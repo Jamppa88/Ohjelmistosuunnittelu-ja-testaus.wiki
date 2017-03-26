@@ -154,7 +154,6 @@ Käytettävyys esittää pääosaa järjestelmessä, eli kaikki turha on karsitt
 * [Testitapaus 1, kirjautumisen testaus](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)
 * [Testitapaus 2, pdf-linkin toimivuus](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)
 * [Testitapaus 3, arvioinnin testaus](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)
-* [Testitapaus 4, koko prosessin läpikäynti](https://github.com/Jamppa88/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)
 
 
 
